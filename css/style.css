@@ -109,7 +109,13 @@ table.fares { width: 100%; border-collapse: collapse; background: #fff; }
 
 /* Jetties */
 .jetty-photo { margin: 0 0 1rem; }
-.jetty-photo img { width: 100%; height: 260px; border-radius: 14px; display: block; }
+.jetty-photo img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+}
 .jetty-photo figcaption { font-size: .9rem; color: var(--muted); margin-top: .35rem; }
 .jump { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .jump a {
