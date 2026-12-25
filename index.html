@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nadipaar Ferries | Boats across the Sonmati river</title>
+  <meta name="description" content="Timetables, fares and jetty information for the Nadipaar Ferry Co-operative (fictional) on the Sonmati river.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="js/menu.js"></script>
+</head>
+<body>
+  <div class="alert-strip" role="note">Fog advisory: morning boats may leave up to 15 minutes late until 31 January.</div>
+  <div class="page">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40"> <span>Nadipaar Ferries</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <nav aria-label="Main">
+          <ul id="site-menu" class="menu">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="timetable.html">Timetable</a></li>
+            <li><a href="fares.html">Fares</a></li>
+            <li><a href="jetties.html">Jetties</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <h1>Ferries across the Sonmati, every day</h1>
+        <p class="lead">Four boat routes link Bhuvanghat town, both river banks and the islands of Majhi Tapu, Chandrachar and Sarson Char.</p>
+      </section>
+
+      <div class="cards">
+        <section class="card next-ferry" aria-labelledby="nf-heading">
+          <h2 id="nf-heading">Next boats from Bhuvanghat</h2>
+          <dl>
+            <dt>Town Crossing to Pipaltola (Pier A)</dt>
+            <dd id="nf-r1">--:--</dd>
+            <dt>Island Line to Sarson Char (Pier B)</dt>
+            <dd id="nf-r2">--:--</dd>
+          </dl>
+          <p class="small">Times are Indian Standard Time. Allow 8 minutes to walk between Pier A and Pier B.</p>
+        </section>
+
+        <section class="card" aria-labelledby="status-heading">
+          <h2 id="status-heading">Service status today</h2>
+          <ul class="status-list">
+            <li>Town Crossing <span class="badge ok">Running</span></li>
+            <li>Island Line <span class="badge delayed">Delayed about 15 min</span></li>
+            <li>Upriver Line <span class="badge ok">Running</span></li>
+            <li>Market Boat <span class="badge cancelled">Cancelled today</span></li>
+          </ul>
+          <p class="small">Updated by the office at 07:15.</p>
+        </section>
+      </div>
+
+      <section class="notice">
+        <h2>यात्रियों के लिए सूचना</h2>
+        <p>12 साल से कम उम्र के बच्चों के लिए हर नाव पर लाइफ़ जैकेट पहनना ज़रूरी है। नाव में चढ़ते और उतरते समय कतार में रहें।</p>
+      </section>
+
+      <section class="notice">
+        <h2>Notice for passengers</h2>
+        <p>Children under 12 must wear a life jacket on every boat. Please queue when you get on and off.</p>
+      </section>
+
+      <section aria-labelledby="links-heading">
+        <h2 id="links-heading">Plan your trip</h2>
+        <div class="cards">
+          <a class="card link-card" href="timetable.html"><strong>Timetable</strong><span>Town Crossing and Island Line, Monday to Saturday</span></a>
+          <a class="card link-card" href="fares.html"><strong>Fares</strong><span>Passengers, two-wheelers and bicycles</span></a>
+          <a class="card link-card" href="jetties.html"><strong>Jetties</strong><span>Facilities and access at all 8 jetties</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <p><strong>Nadipaar Ferry Co-operative (fictional)</strong> &middot; Office: Bhuvanghat Main Jetty, Pier A &middot; Ticket counter open 05:00 to 22:00</p>
+        <p>This co-operative, its jetties and its timetable are fictional. The site was made for a Torodo practice task.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="js/next-ferry.js"></script>
+</body>
+</html>
