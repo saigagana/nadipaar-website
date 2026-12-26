@@ -1,0 +1,9 @@
+{
+  "name": "nadipaar-journey-planner",
+  "private": true,
+  "type": "module",
+  "description": "Ferry journey planner for Nadipaar Ferry Co-operative (fictional). Torodo Web Development Task 3 starter.",
+  "scripts": {
+    "test": "node tests/run-node.mjs"
+  }
+}

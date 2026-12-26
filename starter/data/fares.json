@@ -1,0 +1,36 @@
+{
+  "currency": "INR",
+  "note": "Adult fares in rupees. Children under 5 travel free; that is not part of this task.",
+  "routes": {
+    "R1": {
+      "type": "flat",
+      "adult": 10
+    },
+    "R2": {
+      "type": "by_stops",
+      "adult": [
+        12,
+        18,
+        22
+      ],
+      "explain": "Index 0 = 1 stop travelled, index 1 = 2 stops, index 2 = 3 stops"
+    },
+    "R3": {
+      "type": "flat",
+      "adult": 15
+    },
+    "R4": {
+      "type": "by_stops",
+      "adult": [
+        14,
+        20
+      ],
+      "explain": "Index 0 = 1 stop travelled, index 1 = 2 stops"
+    }
+  },
+  "night_surcharge": {
+    "from": "22:00",
+    "adult": 5,
+    "explain": "Add 5 to each leg whose boat leaves its boarding jetty at or after 22:00 (24:xx times count too)."
+  }
+}

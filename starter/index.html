@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan a ferry journey | Nadipaar Ferry Co-operative (fictional)</title>
+  <meta name="description" content="Find the next ferry between the jetties of the Nadipaar Ferry Co-operative (fictional), with changes, waiting times and fares.">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">Nadipaar Ferries <small>(fictional)</small></a>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1>Plan a ferry journey</h1>
+    <p class="lead">Times follow the timetable for 1 January to 31 March 2027, in Indian Standard Time.</p>
+
+    <form id="search" class="search" novalidate>
+      <div class="field">
+        <label for="from">From</label>
+        <select id="from" name="from" required>
+          <option value="">Choose a jetty</option>
+        </select>
+      </div>
+      <button type="button" id="swap" class="swap">Swap</button>
+      <div class="field">
+        <label for="to">To</label>
+        <select id="to" name="to" required>
+          <option value="">Choose a jetty</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="date">Date</label>
+        <input id="date" name="date" type="date"
+       min="2027-01-01" max="2027-03-31">
+      </div>
+      <div class="field">
+        <label for="time">Leave at or after</label>
+        <input id="time" name="time" type="time" required>
+      </div>
+      <button type="submit" class="primary">Find ferries</button>
+    </form>
+
+    <section id="results" class="results"></section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Nadipaar Ferry Co-operative is fictional. All timetable data is synthetic and created for Torodo.</p>
+  </footer>
+</body>
+</html>

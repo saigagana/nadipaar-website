@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planner tests | Nadipaar journey planner</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 1rem; color: #1f1630; }
+    #summary { font-size: 1.25rem; font-weight: 700; padding: .75rem 1rem; border-radius: 8px; background: #eee; }
+    #summary[data-result="pass"] { background: #dff3e4; color: #0d5323; }
+    #summary[data-result="fail"] { background: #fde2df; color: #7d1a10; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; font-size: .9rem; }
+    th, td { border-bottom: 1px solid #ddd; padding: .4rem .5rem; text-align: left; vertical-align: top; }
+    td.r { font-weight: 700; white-space: nowrap; }
+    tr.fail td.r { color: #a12b1d; }
+    tr.pass td.r { color: #17733a; }
+    code { font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <h1>Journey planner tests</h1>
+  <p>Do not edit this folder. Open this page through a local server or GitHub Pages (not by double-clicking the file).</p>
+  <p id="summary" role="status">Running tests...</p>
+  <table>
+    <thead><tr><th scope="col">Result</th><th scope="col">Group</th><th scope="col">Test</th><th scope="col">Problem</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    // If the module below cannot even load (for example a syntax error in your code), say so.
+    window.__testsStarted = false;
+    setTimeout(function () {
+      if (!window.__testsStarted) {
+        var s = document.getElementById('summary');
+        s.dataset.result = 'fail';
+        s.textContent = 'The tests could not start. Open the browser console (F12) to see the error.';
+      }
+    }, 4000);
+  </script>
+  <script type="module">
+    import { runAll } from './runner.js';
+    window.__testsStarted = true;
+    const summary = document.getElementById('summary');
+    const get = (p) => fetch(p).then((r) => { if (!r.ok) throw new Error(`${p}: HTTP ${r.status}`); return r.json(); });
+    try {
+      const [network, alerts, fares, casesFile] = await Promise.all([
+        get('../data/network.json'), get('../data/alerts.json'), get('../data/fares.json'), get('./cases.json'),
+      ]);
+      const results = runAll({ network, alerts, fares }, casesFile.cases);
+      const rows = document.getElementById('rows');
+      for (const r of results) {
+        const tr = document.createElement('tr');
+        tr.className = r.pass ? 'pass' : 'fail';
+        for (const [text, cls] of [[r.pass ? 'PASS' : 'FAIL', 'r'], [r.group, ''], [r.name, ''], [r.detail, '']]) {
+          const td = document.createElement('td');
+          if (cls) td.className = cls;
+          td.textContent = text;
+          tr.append(td);
+        }
+        rows.append(tr);
+      }
+      const unit = results.filter((r) => r.group === 'unit');
+      const journey = results.filter((r) => r.group === 'journey');
+      const failed = results.filter((r) => !r.pass).length;
+      summary.dataset.result = failed ? 'fail' : 'pass';
+      summary.textContent = `${failed ? `${failed} FAILED` : 'ALL TESTS PASSED'} - unit ${unit.filter((r) => r.pass).length}/${unit.length}, journeys ${journey.filter((r) => r.pass).length}/${journey.length}`;
+    } catch (error) {
+      summary.dataset.result = 'fail';
+      summary.textContent = `Could not run the tests: ${error.message}`;
+    }
+  </script>
+</body>
+</html>

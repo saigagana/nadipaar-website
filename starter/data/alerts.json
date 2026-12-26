@@ -1,0 +1,67 @@
+{
+  "network": "Nadipaar Ferry Co-operative (fictional)",
+  "updated_on": "2027-01-10",
+  "note": "Only alerts of type 'cancellation' and 'jetty_closed' change the plan. Other types are for display only.",
+  "alerts": [
+    {
+      "id": "AL-101",
+      "type": "cancellation",
+      "trip_ids": [
+        "R2-BHG-0940-WKD"
+      ],
+      "dates": [
+        "2027-01-15"
+      ],
+      "text": "Island Line 09:40 from Bhuvanghat is cancelled today: engine repair."
+    },
+    {
+      "id": "AL-102",
+      "type": "cancellation",
+      "trip_ids": [
+        "R3-PPT-0730-DLY",
+        "R3-LHP-0800-DLY"
+      ],
+      "dates": [
+        "2027-01-15",
+        "2027-01-16"
+      ],
+      "text": "Upriver Line: the 07:30 from Pipaltola and the 08:00 from Lohapul are cancelled (crew training)."
+    },
+    {
+      "id": "AL-103",
+      "type": "jetty_closed",
+      "jetty": "LHP",
+      "from": "2027-01-18",
+      "to": "2027-01-22",
+      "text": "Lohapul jetty is closed for repairs from 18 to 22 January. Upriver Line boats will not stop there."
+    },
+    {
+      "id": "AL-104",
+      "type": "notice",
+      "from": "2027-01-01",
+      "to": "2027-03-31",
+      "text": "Life jackets are compulsory for children under 12 on every boat."
+    },
+    {
+      "id": "AL-105",
+      "type": "delay_warning",
+      "route": "R4",
+      "dates": [
+        "2027-01-20",
+        "2027-01-21"
+      ],
+      "text": "Morning fog: the Market Boat may run up to 15 minutes late. Timetable times still apply."
+    },
+    {
+      "id": "AL-106",
+      "type": "cancellation",
+      "trip_ids": [
+        "R4-NYB-1215-NMK"
+      ],
+      "dates": [
+        "2027-02-05"
+      ],
+      "text": "Market Boat 12:15 from Nayabazar Ghat is cancelled today."
+    }
+  ]
+}

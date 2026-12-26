@@ -1,0 +1,700 @@
+{
+  "_note": "Do not edit. The reviewer runs these exact cases.",
+  "cases": [
+    {
+      "id": "direct-r1",
+      "why": "Direct boat, Town Crossing",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-01-12",
+        "time": "07:05"
+      },
+      "expected": {
+        "found": true,
+        "depart": "07:30",
+        "arrive": "07:45",
+        "changes": 0,
+        "fare": 10,
+        "legs": [
+          {
+            "trip": "R1-BHG-0730-WKD",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "07:30",
+            "arrive": "07:45"
+          }
+        ]
+      }
+    },
+    {
+      "id": "direct-exact-time",
+      "why": "A boat leaving exactly at the asked time counts",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-01-12",
+        "time": "07:30"
+      },
+      "expected": {
+        "found": true,
+        "depart": "07:30",
+        "arrive": "07:45",
+        "changes": 0,
+        "fare": 10,
+        "legs": [
+          {
+            "trip": "R1-BHG-0730-WKD",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "07:30",
+            "arrive": "07:45"
+          }
+        ]
+      }
+    },
+    {
+      "id": "board-midway-uses-dep",
+      "why": "Boarding at a middle stop uses the departure time there, not the arrival time",
+      "query": {
+        "from": "MJT",
+        "to": "SSC",
+        "date": "2027-01-12",
+        "time": "09:02"
+      },
+      "expected": {
+        "found": true,
+        "depart": "09:03",
+        "arrive": "09:39",
+        "changes": 0,
+        "fare": 18,
+        "legs": [
+          {
+            "trip": "R2-BHG-0840-WKD",
+            "route": "R2",
+            "from": "MJT",
+            "to": "SSC",
+            "depart": "09:03",
+            "arrive": "09:39"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alight-uses-arr",
+      "why": "Getting off uses the arrival time",
+      "query": {
+        "from": "CHC",
+        "to": "BHG",
+        "date": "2027-01-12",
+        "time": "10:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "10:08",
+        "arrive": "10:49",
+        "changes": 0,
+        "fare": 18,
+        "legs": [
+          {
+            "trip": "R2-SSC-0950-WKD",
+            "route": "R2",
+            "from": "CHC",
+            "to": "BHG",
+            "depart": "10:08",
+            "arrive": "10:49"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bhg-8-minute-change",
+      "why": "Changing at Bhuvanghat needs 8 minutes (two piers)",
+      "query": {
+        "from": "PPT",
+        "to": "MJT",
+        "date": "2027-01-12",
+        "time": "06:45"
+      },
+      "expected": {
+        "found": true,
+        "depart": "06:50",
+        "arrive": "08:00",
+        "changes": 1,
+        "fare": 22,
+        "legs": [
+          {
+            "trip": "R1-PPT-0650-WKD",
+            "route": "R1",
+            "from": "PPT",
+            "to": "BHG",
+            "depart": "06:50",
+            "arrive": "07:05"
+          },
+          {
+            "trip": "R2-BHG-0740-WKD",
+            "route": "R2",
+            "from": "BHG",
+            "to": "MJT",
+            "depart": "07:40",
+            "arrive": "08:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "latest-departure-tiebreak",
+      "why": "Same arrival: choose the later departure (less waiting)",
+      "query": {
+        "from": "BHG",
+        "to": "KTG",
+        "date": "2027-01-12",
+        "time": "06:25"
+      },
+      "expected": {
+        "found": true,
+        "depart": "07:00",
+        "arrive": "07:55",
+        "changes": 1,
+        "fare": 25,
+        "legs": [
+          {
+            "trip": "R1-BHG-0700-WKD",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "07:00",
+            "arrive": "07:15"
+          },
+          {
+            "trip": "R3-PPT-0730-DLY",
+            "route": "R3",
+            "from": "PPT",
+            "to": "KTG",
+            "depart": "07:30",
+            "arrive": "07:55"
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-changes",
+      "why": "Three boats, two changes",
+      "query": {
+        "from": "SSC",
+        "to": "LHP",
+        "date": "2027-01-12",
+        "time": "07:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "07:50",
+        "arrive": "10:32",
+        "changes": 2,
+        "fare": 47,
+        "legs": [
+          {
+            "trip": "R2-SSC-0750-WKD",
+            "route": "R2",
+            "from": "SSC",
+            "to": "BHG",
+            "depart": "07:50",
+            "arrive": "08:49"
+          },
+          {
+            "trip": "R1-BHG-0900-WKD",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "09:00",
+            "arrive": "09:15"
+          },
+          {
+            "trip": "R3-PPT-0945-DLY",
+            "route": "R3",
+            "from": "PPT",
+            "to": "LHP",
+            "depart": "09:45",
+            "arrive": "10:32"
+          }
+        ]
+      }
+    },
+    {
+      "id": "market-day",
+      "why": "Market Boat on a market day (Monday)",
+      "query": {
+        "from": "NYB",
+        "to": "KTG",
+        "date": "2027-01-11",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "08:15",
+        "arrive": "09:11",
+        "changes": 0,
+        "fare": 20,
+        "legs": [
+          {
+            "trip": "R4-NYB-0815-MKT",
+            "route": "R4",
+            "from": "NYB",
+            "to": "KTG",
+            "depart": "08:15",
+            "arrive": "09:11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "non-market-day",
+      "why": "Market Boat on a Tuesday: only three boats a day",
+      "query": {
+        "from": "NYB",
+        "to": "KTG",
+        "date": "2027-01-12",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "12:15",
+        "arrive": "13:11",
+        "changes": 0,
+        "fare": 20,
+        "legs": [
+          {
+            "trip": "R4-NYB-1215-NMK",
+            "route": "R4",
+            "from": "NYB",
+            "to": "KTG",
+            "depart": "12:15",
+            "arrive": "13:11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "friday-0540-suspended",
+      "why": "The 05:40 Island Line boat does not run on Fridays",
+      "query": {
+        "from": "BHG",
+        "to": "MJT",
+        "date": "2027-01-15",
+        "time": "05:30"
+      },
+      "expected": {
+        "found": true,
+        "depart": "06:40",
+        "arrive": "07:00",
+        "changes": 0,
+        "fare": 12,
+        "legs": [
+          {
+            "trip": "R2-BHG-0640-WKD",
+            "route": "R2",
+            "from": "BHG",
+            "to": "MJT",
+            "depart": "06:40",
+            "arrive": "07:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "thursday-0540-runs",
+      "why": "The 05:40 Island Line boat runs on Thursdays",
+      "query": {
+        "from": "BHG",
+        "to": "MJT",
+        "date": "2027-01-14",
+        "time": "05:30"
+      },
+      "expected": {
+        "found": true,
+        "depart": "05:40",
+        "arrive": "06:00",
+        "changes": 0,
+        "fare": 12,
+        "legs": [
+          {
+            "trip": "R2-BHG-0540-NOFRI",
+            "route": "R2",
+            "from": "BHG",
+            "to": "MJT",
+            "depart": "05:40",
+            "arrive": "06:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sunday-timetable",
+      "why": "Sunday timetable on the Town Crossing",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-01-17",
+        "time": "06:10"
+      },
+      "expected": {
+        "found": true,
+        "depart": "06:45",
+        "arrive": "07:00",
+        "changes": 0,
+        "fare": 10,
+        "legs": [
+          {
+            "trip": "R1-BHG-0645-SUN",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "06:45",
+            "arrive": "07:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holiday-uses-sunday",
+      "why": "26 January (a Tuesday) uses the Sunday timetable",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-01-26",
+        "time": "06:10"
+      },
+      "expected": {
+        "found": true,
+        "depart": "06:45",
+        "arrive": "07:00",
+        "changes": 0,
+        "fare": 10,
+        "legs": [
+          {
+            "trip": "R1-BHG-0645-SUN",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "06:45",
+            "arrive": "07:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mela-after-midnight",
+      "why": "Mela night boat after midnight, with the night surcharge",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-01-14",
+        "time": "23:30"
+      },
+      "expected": {
+        "found": true,
+        "depart": "24:00",
+        "arrive": "24:15",
+        "changes": 0,
+        "fare": 15,
+        "legs": [
+          {
+            "trip": "R1-BHG-2400-MELA",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "24:00",
+            "arrive": "24:15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "no-mela-other-night",
+      "why": "No night boats on a normal day",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-01-13",
+        "time": "23:30"
+      },
+      "expected": {
+        "found": false,
+        "reason": "no-more-today"
+      }
+    },
+    {
+      "id": "cancelled-direct",
+      "why": "The 09:40 Island Line boat is cancelled on 15 January",
+      "query": {
+        "from": "BHG",
+        "to": "SSC",
+        "date": "2027-01-15",
+        "time": "09:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "10:40",
+        "arrive": "11:39",
+        "changes": 0,
+        "fare": 22,
+        "legs": [
+          {
+            "trip": "R2-BHG-1040-WKD",
+            "route": "R2",
+            "from": "BHG",
+            "to": "SSC",
+            "depart": "10:40",
+            "arrive": "11:39"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cancelled-connection",
+      "why": "A cancelled connecting boat changes the whole plan",
+      "query": {
+        "from": "BHG",
+        "to": "KTG",
+        "date": "2027-01-15",
+        "time": "07:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "07:30",
+        "arrive": "08:40",
+        "changes": 1,
+        "fare": 25,
+        "legs": [
+          {
+            "trip": "R1-BHG-0730-WKD",
+            "route": "R1",
+            "from": "BHG",
+            "to": "PPT",
+            "depart": "07:30",
+            "arrive": "07:45"
+          },
+          {
+            "trip": "R3-PPT-0815-DLY",
+            "route": "R3",
+            "from": "PPT",
+            "to": "KTG",
+            "depart": "08:15",
+            "arrive": "08:40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "closed-destination",
+      "why": "Lohapul is closed from 18 to 22 January",
+      "query": {
+        "from": "PPT",
+        "to": "LHP",
+        "date": "2027-01-19",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": false,
+        "reason": "jetty-closed"
+      }
+    },
+    {
+      "id": "closed-jetty-passed",
+      "why": "Boats still run past a closed jetty",
+      "query": {
+        "from": "PPT",
+        "to": "KTG",
+        "date": "2027-01-19",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "08:15",
+        "arrive": "08:40",
+        "changes": 0,
+        "fare": 15,
+        "legs": [
+          {
+            "trip": "R3-PPT-0815-DLY",
+            "route": "R3",
+            "from": "PPT",
+            "to": "KTG",
+            "depart": "08:15",
+            "arrive": "08:40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "change-at-chandrachar",
+      "why": "Island Line to Market Boat at Chandrachar",
+      "query": {
+        "from": "MJT",
+        "to": "NYB",
+        "date": "2027-01-11",
+        "time": "07:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "07:03",
+        "arrive": "08:26",
+        "changes": 1,
+        "fare": 26,
+        "legs": [
+          {
+            "trip": "R2-BHG-0640-WKD",
+            "route": "R2",
+            "from": "MJT",
+            "to": "CHC",
+            "depart": "07:03",
+            "arrive": "07:21"
+          },
+          {
+            "trip": "R4-KTG-0730-MKT",
+            "route": "R4",
+            "from": "CHC",
+            "to": "NYB",
+            "depart": "08:04",
+            "arrive": "08:26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "no-more-today",
+      "why": "After the last boat",
+      "query": {
+        "from": "SSC",
+        "to": "BHG",
+        "date": "2027-01-12",
+        "time": "20:30"
+      },
+      "expected": {
+        "found": false,
+        "reason": "no-more-today"
+      }
+    },
+    {
+      "id": "no-service-sunday",
+      "why": "No Market Boat at all on Sundays",
+      "query": {
+        "from": "NYB",
+        "to": "CHC",
+        "date": "2027-01-17",
+        "time": "06:00"
+      },
+      "expected": {
+        "found": false,
+        "reason": "no-service"
+      }
+    },
+    {
+      "id": "unknown-jetty",
+      "why": "A jetty code that does not exist",
+      "query": {
+        "from": "XYZ",
+        "to": "PPT",
+        "date": "2027-01-12",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": false,
+        "reason": "unknown-jetty"
+      }
+    },
+    {
+      "id": "same-jetty",
+      "why": "Start and end are the same",
+      "query": {
+        "from": "BHG",
+        "to": "BHG",
+        "date": "2027-01-12",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": false,
+        "reason": "same-jetty"
+      }
+    },
+    {
+      "id": "outside-timetable",
+      "why": "Date after the timetable ends",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-04-02",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": false,
+        "reason": "outside-timetable"
+      }
+    },
+    {
+      "id": "bad-date-format",
+      "why": "Date in the wrong format",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "15-01-2027",
+        "time": "08:00"
+      },
+      "expected": {
+        "found": false,
+        "reason": "bad-query"
+      }
+    },
+    {
+      "id": "bad-time-format",
+      "why": "Time without leading zero",
+      "query": {
+        "from": "BHG",
+        "to": "PPT",
+        "date": "2027-01-12",
+        "time": "7:5"
+      },
+      "expected": {
+        "found": false,
+        "reason": "bad-query"
+      }
+    },
+    {
+      "id": "evening-cross-river",
+      "why": "Evening trip across two lines",
+      "query": {
+        "from": "MJT",
+        "to": "KTG",
+        "date": "2027-01-13",
+        "time": "16:00"
+      },
+      "expected": {
+        "found": true,
+        "depart": "16:03",
+        "arrive": "17:11",
+        "changes": 1,
+        "fare": 26,
+        "legs": [
+          {
+            "trip": "R2-BHG-1540-WKD",
+            "route": "R2",
+            "from": "MJT",
+            "to": "CHC",
+            "depart": "16:03",
+            "arrive": "16:21"
+          },
+          {
+            "trip": "R4-NYB-1615-MKT",
+            "route": "R4",
+            "from": "CHC",
+            "to": "KTG",
+            "depart": "16:41",
+            "arrive": "17:11"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,5036 @@
+{
+ "network": "Nadipaar Ferry Co-operative (fictional)",
+ "data_notice": "All data is synthetic and created for Torodo.",
+ "timezone": "Asia/Kolkata",
+ "valid_from": "2027-01-01",
+ "valid_to": "2027-03-31",
+ "time_format": "HH:MM on the service day. Times after midnight continue past 24:00 (24:20 = 00:20 the next morning).",
+ "jetties": [
+  {
+   "code": "BHG",
+   "name": "Bhuvanghat Main Jetty",
+   "name_hi": "भुवनघाट मुख्य घाट",
+   "min_change_min": 8,
+   "note": "Town Crossing boats use Pier A and Island Line boats use Pier B, 400 m apart. Allow 8 minutes to change."
+  },
+  {
+   "code": "PPT",
+   "name": "Pipaltola",
+   "name_hi": "पीपलटोला",
+   "min_change_min": 5,
+   "note": ""
+  },
+  {
+   "code": "MJT",
+   "name": "Majhi Tapu",
+   "name_hi": "माझी टापू",
+   "min_change_min": 5,
+   "note": "Island jetty."
+  },
+  {
+   "code": "CHC",
+   "name": "Chandrachar",
+   "name_hi": "चंद्रचर",
+   "min_change_min": 5,
+   "note": "Island jetty. Island Line and Market Boat meet here."
+  },
+  {
+   "code": "SSC",
+   "name": "Sarson Char",
+   "name_hi": "सरसों चर",
+   "min_change_min": 5,
+   "note": "Island jetty. End of the Island Line."
+  },
+  {
+   "code": "KTG",
+   "name": "Kaithi Ghat",
+   "name_hi": "कैथी घाट",
+   "min_change_min": 5,
+   "note": "Upriver Line and Market Boat meet here."
+  },
+  {
+   "code": "LHP",
+   "name": "Lohapul",
+   "name_hi": "लोहापुल",
+   "min_change_min": 5,
+   "note": "End of the Upriver Line."
+  },
+  {
+   "code": "NYB",
+   "name": "Nayabazar Ghat",
+   "name_hi": "नयाबाज़ार घाट",
+   "min_change_min": 6,
+   "note": "Market Boat terminus, steep steps. Allow 6 minutes to change."
+  }
+ ],
+ "routes": [
+  {
+   "id": "R1",
+   "name": "Town Crossing",
+   "name_hi": "नगर पारघाट",
+   "colour": "#7a3e9d"
+  },
+  {
+   "id": "R2",
+   "name": "Island Line",
+   "name_hi": "टापू लाइन",
+   "colour": "#e0674f"
+  },
+  {
+   "id": "R3",
+   "name": "Upriver Line",
+   "name_hi": "ऊपरी धारा लाइन",
+   "colour": "#3f7d6e"
+  },
+  {
+   "id": "R4",
+   "name": "Market Boat",
+   "name_hi": "हाट नाव",
+   "colour": "#b07a1e"
+  }
+ ],
+ "services": [
+  {
+   "id": "WKD",
+   "label": "Monday to Saturday",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "NOFRI",
+   "label": "Monday to Thursday and Saturday (not Friday: weekly engine maintenance)",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "SUN",
+   "label": "Sundays (and holidays listed in service_exceptions)",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "DLY",
+   "label": "Every day",
+   "days": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "MKT",
+   "label": "Market days: Monday, Wednesday and Saturday",
+   "days": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "NMK",
+   "label": "Tuesday, Thursday and Friday (no Market Boat on Sundays)",
+   "days": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "MELA",
+   "label": "Special dates only (see service_exceptions)",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "service_exceptions": [
+  {
+   "date": "2027-01-14",
+   "add": [
+    "MELA"
+   ],
+   "remove": [],
+   "reason": "Sonmati Ghat Mela (fictional fair): extra night boats on the Town Crossing until 01:00."
+  },
+  {
+   "date": "2027-01-26",
+   "add": [
+    "SUN"
+   ],
+   "remove": [
+    "WKD",
+    "NOFRI"
+   ],
+   "reason": "Republic Day: Sunday timetable on the Town Crossing and the Island Line."
+  }
+ ],
+ "trips": [
+  {
+   "id": "R3-LHP-1915-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "19:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "19:35",
+     "dep": "19:37"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "20:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-0815-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "08:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "08:40",
+     "dep": "08:42"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "09:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2320-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "23:20"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "23:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1600-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "16:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "16:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2220-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "22:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "22:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-0630-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "06:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "06:50",
+     "dep": "06:52"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "07:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1015-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "10:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "10:37",
+     "dep": "10:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "11:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-0715-NMK",
+   "route": "R4",
+   "service": "NMK",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "07:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "07:37",
+     "dep": "07:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "08:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0645-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "06:45"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "07:00",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1400-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "14:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "14:20",
+     "dep": "14:22"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "14:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1440-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "14:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "15:00",
+     "dep": "15:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "15:21",
+     "dep": "15:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "15:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1240-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "12:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "13:00",
+     "dep": "13:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "13:21",
+     "dep": "13:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "13:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2050-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "20:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "21:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-0850-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "08:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "09:05",
+     "dep": "09:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "09:26",
+     "dep": "09:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "09:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-0800-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "08:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "08:20",
+     "dep": "08:22"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "08:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1905-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "19:05"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "19:20",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0600-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "06:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "06:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1500-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "15:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "15:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0705-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "07:05"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "07:20",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1435-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "14:35"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "14:50",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-0840-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "08:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "09:00",
+     "dep": "09:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "09:21",
+     "dep": "09:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "09:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1440-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "14:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "15:00",
+     "dep": "15:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "15:21",
+     "dep": "15:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "15:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1345-NMK",
+   "route": "R4",
+   "service": "NMK",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "13:45"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "14:15",
+     "dep": "14:19"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "14:41",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1330-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "13:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "13:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1450-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "14:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "15:05",
+     "dep": "15:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "15:26",
+     "dep": "15:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "15:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2240-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "22:40"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "22:55",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0720-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "07:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "07:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2300-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "23:00"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "23:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1930-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "19:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "19:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1820-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "18:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "18:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1620-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "16:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "16:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1040-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "10:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "11:00",
+     "dep": "11:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "11:21",
+     "dep": "11:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "11:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1115-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "11:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "11:40",
+     "dep": "11:42"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "12:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-0950-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "09:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "10:05",
+     "dep": "10:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "10:26",
+     "dep": "10:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "10:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1150-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "11:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "12:05",
+     "dep": "12:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "12:26",
+     "dep": "12:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "12:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1730-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "17:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "17:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1250-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "12:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "13:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1550-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "15:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "16:05",
+     "dep": "16:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "16:26",
+     "dep": "16:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "16:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-0730-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "07:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "07:55",
+     "dep": "07:57"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "08:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1520-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "15:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "15:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-0615-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "06:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "06:37",
+     "dep": "06:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "07:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1300-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "13:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "13:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0530-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "05:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "05:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1520-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "15:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "15:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-0940-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "09:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "10:00",
+     "dep": "10:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "10:21",
+     "dep": "10:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "10:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1420-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "14:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "14:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1030-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "10:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "10:55",
+     "dep": "10:57"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "11:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1100-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "11:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "11:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1750-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "17:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "18:05",
+     "dep": "18:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "18:26",
+     "dep": "18:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "18:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2015-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "20:15"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "20:30",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1840-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "18:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "19:00",
+     "dep": "19:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "19:21",
+     "dep": "19:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "19:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1515-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "15:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "15:37",
+     "dep": "15:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "16:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0815-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "08:15"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "08:30",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2020-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "20:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "20:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1120-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "11:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "11:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0730-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "07:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "07:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1230-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "12:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "12:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-0715-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "07:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "07:37",
+     "dep": "07:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "08:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2130-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "21:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "21:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1800-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "18:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "18:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2340-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "23:40"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "23:55",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-0750-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "07:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "08:05",
+     "dep": "08:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "08:26",
+     "dep": "08:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "08:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1715-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "17:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "17:37",
+     "dep": "17:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "18:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1615-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "16:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "16:37",
+     "dep": "16:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "17:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1530-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "15:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "16:00",
+     "dep": "16:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "16:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0700-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "07:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "07:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1050-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "10:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "11:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1650-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "16:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "17:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1820-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "18:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "18:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1230-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "12:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "12:50",
+     "dep": "12:52"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "13:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1500-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "15:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "15:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-0830-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "08:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "09:00",
+     "dep": "09:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "09:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1830-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "18:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "19:00",
+     "dep": "19:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "19:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1415-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "14:15"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "14:30",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-0715-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "07:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "07:35",
+     "dep": "07:37"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "08:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1315-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "13:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "13:37",
+     "dep": "13:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "14:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1350-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "13:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "14:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0820-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "08:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "08:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1950-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "19:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "20:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1430-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "14:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "14:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1350-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "13:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "14:05",
+     "dep": "14:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "14:26",
+     "dep": "14:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "14:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1240-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "12:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "13:00",
+     "dep": "13:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "13:21",
+     "dep": "13:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "13:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1540-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "15:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "16:00",
+     "dep": "16:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "16:21",
+     "dep": "16:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "16:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1030-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "10:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "11:00",
+     "dep": "11:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "11:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1430-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "14:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "15:00",
+     "dep": "15:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "15:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1740-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "17:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "18:00",
+     "dep": "18:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "18:21",
+     "dep": "18:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "18:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1200-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "12:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "12:25",
+     "dep": "12:27"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "12:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1330-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "13:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "13:55",
+     "dep": "13:57"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "14:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1145-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "11:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "12:05",
+     "dep": "12:07"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "12:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1845-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "18:45"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "19:00",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1615-NMK",
+   "route": "R4",
+   "service": "NMK",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "16:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "16:37",
+     "dep": "16:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "17:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1800-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "18:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "18:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1640-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "16:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "17:00",
+     "dep": "17:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "17:21",
+     "dep": "17:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "17:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0945-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "09:45"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "10:00",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-0840-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "08:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "09:00",
+     "dep": "09:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "09:21",
+     "dep": "09:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "09:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1220-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "12:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "12:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1250-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "12:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "13:05",
+     "dep": "13:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "13:26",
+     "dep": "13:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "13:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1000-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "10:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "10:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1700-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "17:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "17:20",
+     "dep": "17:22"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "17:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1245-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "12:45"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "13:00",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1850-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "18:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "19:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1950-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "19:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "20:05",
+     "dep": "20:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "20:26",
+     "dep": "20:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "20:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-0740-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "07:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "08:00",
+     "dep": "08:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "08:21",
+     "dep": "08:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "08:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0900-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "09:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "09:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1020-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "10:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "10:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2420-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "24:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "24:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-2000-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "20:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "20:20",
+     "dep": "20:22"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "20:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0800-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "08:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "08:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1130-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "11:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "11:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2035-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "20:35"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "20:50",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1005-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "10:05"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "10:20",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1545-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "15:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "16:10",
+     "dep": "16:12"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "16:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1605-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "16:05"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "16:20",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1530-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "15:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "15:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1445-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "14:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "15:05",
+     "dep": "15:07"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "15:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1530-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "15:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "15:50",
+     "dep": "15:52"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "16:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1900-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "19:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "19:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1630-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "16:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "16:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-0645-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "06:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "07:10",
+     "dep": "07:12"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "07:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1930-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "19:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "19:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1215-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "12:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "12:37",
+     "dep": "12:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "13:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0920-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "09:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "09:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1650-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "16:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "17:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0620-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "06:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "06:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1115-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "11:15"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "11:30",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0620-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "06:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "06:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1350-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "13:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "14:05",
+     "dep": "14:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "14:26",
+     "dep": "14:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "14:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1735-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "17:35"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "17:50",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0900-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "09:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "09:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-0640-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "06:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "07:00",
+     "dep": "07:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "07:21",
+     "dep": "07:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "07:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-0915-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "09:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "09:37",
+     "dep": "09:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "10:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0930-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "09:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "09:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0835-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "08:35"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "08:50",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-0650-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "06:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "07:05",
+     "dep": "07:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "07:26",
+     "dep": "07:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "07:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1800-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "18:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "18:25",
+     "dep": "18:27"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "18:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1130-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "11:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "12:00",
+     "dep": "12:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "12:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1400-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "14:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "14:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0650-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "06:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "07:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1850-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "18:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "19:05",
+     "dep": "19:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "19:26",
+     "dep": "19:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "19:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2120-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "21:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "21:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0950-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "09:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "10:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2000-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "20:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "20:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-0750-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "07:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "08:05",
+     "dep": "08:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "08:26",
+     "dep": "08:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "08:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1700-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "17:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "17:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-0845-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "08:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "09:05",
+     "dep": "09:07"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "09:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1315-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "13:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "13:35",
+     "dep": "13:37"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "14:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2500-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "25:00"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "25:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-0900-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "09:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "09:25",
+     "dep": "09:27"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "09:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1050-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "10:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "11:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1950-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "19:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "20:05",
+     "dep": "20:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "20:26",
+     "dep": "20:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "20:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0550-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "05:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "06:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0600-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "06:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "06:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1330-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "13:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "14:00",
+     "dep": "14:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "14:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1730-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "17:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "18:00",
+     "dep": "18:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "18:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2100-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "21:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "21:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1215-NMK",
+   "route": "R4",
+   "service": "NMK",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "12:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "12:37",
+     "dep": "12:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "13:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-0540-NOFRI",
+   "route": "R2",
+   "service": "NOFRI",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "05:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "06:00",
+     "dep": "06:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "06:21",
+     "dep": "06:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "06:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1830-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "18:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "18:50",
+     "dep": "18:52"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "19:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1115-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "11:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "11:37",
+     "dep": "11:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "12:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-0640-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "06:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "07:00",
+     "dep": "07:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "07:21",
+     "dep": "07:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "07:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-0930-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "09:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "10:00",
+     "dep": "10:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "10:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-0930-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "09:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "09:50",
+     "dep": "09:52"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "10:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2100-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "21:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "21:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-0730-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "07:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "08:00",
+     "dep": "08:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "08:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1135-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "11:35"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "11:50",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1200-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "12:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "12:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2400-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "24:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "24:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1030-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "10:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "10:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1840-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "18:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "19:00",
+     "dep": "19:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "19:21",
+     "dep": "19:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "19:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1930-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "19:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "19:55",
+     "dep": "19:57"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "20:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1720-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "17:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "17:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-0845-NMK",
+   "route": "R4",
+   "service": "NMK",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "08:45"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "09:15",
+     "dep": "09:19"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "09:41",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1220-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "12:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "12:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2150-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "21:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "22:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0630-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "06:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "06:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1320-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "13:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "13:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2200-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "22:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "22:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2440-MELA",
+   "route": "R1",
+   "service": "MELA",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "24:40"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "24:55",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1050-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "10:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "11:05",
+     "dep": "11:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "11:26",
+     "dep": "11:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "11:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0830-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "08:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "08:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1745-NMK",
+   "route": "R4",
+   "service": "NMK",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "17:45"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "18:15",
+     "dep": "18:19"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "18:41",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0850-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "08:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "09:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0750-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "07:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "08:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1630-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "16:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "16:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1745-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "17:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "18:05",
+     "dep": "18:07"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "18:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1750-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "17:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "18:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1715-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "17:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "17:40",
+     "dep": "17:42"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "18:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1150-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "11:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "12:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1100-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "11:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "11:20",
+     "dep": "11:22"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "11:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-1415-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "14:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "14:37",
+     "dep": "14:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "15:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1615-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "16:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "16:35",
+     "dep": "16:37"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "17:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-0950-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "09:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "10:05",
+     "dep": "10:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "10:26",
+     "dep": "10:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "10:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1650-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "16:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "17:05",
+     "dep": "17:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "17:26",
+     "dep": "17:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "17:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-2030-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "20:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "20:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1630-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "16:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "17:00",
+     "dep": "17:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "17:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1715-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "17:15"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "17:30",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1415-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "14:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "14:40",
+     "dep": "14:42"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "15:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1550-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "15:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "16:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-0945-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "09:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "10:10",
+     "dep": "10:12"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "10:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1450-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "14:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "15:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1950-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "19:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "20:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-LHP-1015-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "LHP",
+     "arr": null,
+     "dep": "10:15"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "10:35",
+     "dep": "10:37"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "11:02",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1040-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "10:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "11:00",
+     "dep": "11:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "11:21",
+     "dep": "11:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "11:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1550-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "15:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "16:05",
+     "dep": "16:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "16:26",
+     "dep": "16:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "16:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1750-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "17:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "18:05",
+     "dep": "18:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "18:26",
+     "dep": "18:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "18:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-0730-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "07:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "07:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-2120-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "21:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "21:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-KTG-1230-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Nayabazar Ghat",
+   "stops": [
+    {
+     "jetty": "KTG",
+     "arr": null,
+     "dep": "12:30"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "13:00",
+     "dep": "13:04"
+    },
+    {
+     "jetty": "NYB",
+     "arr": "13:26",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-0600-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "06:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "06:25",
+     "dep": "06:27"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "06:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R4-NYB-0815-MKT",
+   "route": "R4",
+   "service": "MKT",
+   "headsign": "Kaithi Ghat",
+   "stops": [
+    {
+     "jetty": "NYB",
+     "arr": null,
+     "dep": "08:15"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "08:37",
+     "dep": "08:41"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "09:11",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0750-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "07:50"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "08:05",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1500-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "15:00"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "15:25",
+     "dep": "15:27"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "15:47",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1845-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "18:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "19:10",
+     "dep": "19:12"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "19:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1030-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "10:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "10:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1545-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "15:45"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "16:00",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1200-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "12:00"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "12:15",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1245-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "12:45"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "13:10",
+     "dep": "13:12"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "13:32",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1640-SUN",
+   "route": "R2",
+   "service": "SUN",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "16:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "17:00",
+     "dep": "17:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "17:21",
+     "dep": "17:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "17:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1340-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "13:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "14:00",
+     "dep": "14:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "14:21",
+     "dep": "14:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "14:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-0920-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "09:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "09:35",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R3-PPT-1630-DLY",
+   "route": "R3",
+   "service": "DLY",
+   "headsign": "Lohapul",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "16:30"
+    },
+    {
+     "jetty": "KTG",
+     "arr": "16:55",
+     "dep": "16:57"
+    },
+    {
+     "jetty": "LHP",
+     "arr": "17:17",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-BHG-1140-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Sarson Char",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "11:40"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "12:00",
+     "dep": "12:03"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "12:21",
+     "dep": "12:24"
+    },
+    {
+     "jetty": "SSC",
+     "arr": "12:39",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R2-SSC-1150-WKD",
+   "route": "R2",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "SSC",
+     "arr": null,
+     "dep": "11:50"
+    },
+    {
+     "jetty": "CHC",
+     "arr": "12:05",
+     "dep": "12:08"
+    },
+    {
+     "jetty": "MJT",
+     "arr": "12:26",
+     "dep": "12:29"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "12:49",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1305-SUN",
+   "route": "R1",
+   "service": "SUN",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "13:05"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "13:20",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-BHG-1830-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Pipaltola",
+   "stops": [
+    {
+     "jetty": "BHG",
+     "arr": null,
+     "dep": "18:30"
+    },
+    {
+     "jetty": "PPT",
+     "arr": "18:45",
+     "dep": null
+    }
+   ]
+  },
+  {
+   "id": "R1-PPT-1920-WKD",
+   "route": "R1",
+   "service": "WKD",
+   "headsign": "Bhuvanghat",
+   "stops": [
+    {
+     "jetty": "PPT",
+     "arr": null,
+     "dep": "19:20"
+    },
+    {
+     "jetty": "BHG",
+     "arr": "19:35",
+     "dep": null
+    }
+   ]
+  }
+ ]
+}
